@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: elastic-babbage-4748a31d5b-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: elastic-babbage-4748a31d5b
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
